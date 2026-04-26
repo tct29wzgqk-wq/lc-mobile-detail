@@ -1,0 +1,148 @@
+Coding 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LC Mobile Detail Co.</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f0f0f;
+        color: #f1f1f1;
+    }
+
+    header {
+        background: #000;
+        padding: 30px;
+        text-align: center;
+        border-bottom: 2px solid #1a73e8;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 30px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .card {
+        background: #1a1a1a;
+        margin: 15px 0;
+        padding: 20px;
+        border-radius: 12px;
+        border: 1px solid #2a2a2a;
+    }
+
+    .price {
+        color: #4da3ff;
+        font-weight: bold;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 12px 20px;
+        background: #1a73e8;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: bold;
+    }
+
+    .btn:hover {
+        background: #155ac2;
+    }
+
+    .highlight {
+        background: #1a73e8;
+        padding: 18px;
+        border-radius: 12px;
+        text-align: center;
+        margin-top: 20px;
+        font-weight: bold;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        font-size: 12px;
+        color: #777;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>LC Mobile Detail Co.</h1>
+    <p>Professional Interior Mobile Car Detailing</p>
+
+    <!-- BOOK NOW BUTTON -->
+    <a class="btn" href="https://instagram.com/" target="_blank">
+        📩 Book Now
+    </a>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>💲 Pricing</h2>
+        <p><span class="price">$100</span> — Small Cars / Single Cab Trucks</p>
+        <p><span class="price">$125</span> — Sedans / SUVs / Trucks (2 Row)</p>
+        <p><span class="price">$150</span> — Minivans / Large SUVs</p>
+    </div>
+
+    <div class="card">
+        <h2>🧼 Included Services</h2>
+        <ul>
+            <li>Deep vacuum (seats, carpets, trunk)</li>
+            <li>Interior wipe down + protection</li>
+            <li>Seat cleaning (cloth & leather)</li>
+            <li>Odor removal</li>
+            <li>Trash removal</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>➕ Add-Ons</h2>
+        <ul>
+            <li>Pet hair removal — +$30</li>
+            <li>Stain removal — +$15 per stain</li>
+        </ul>
+        <p><i>Extra dirty vehicles may cost more</i></p>
+    </div>
+
+    <div class="card">
+        <h2>🎯 Referral Discount</h2>
+        <p>Refer a friend and both get <b>$15 off</b> your next detail!</p>
+    </div>
+
+    <div class="card">
+        <h2>📍 Mobile Service</h2>
+        <p>I come to you — fast, easy, and professional interior detailing.</p>
+    </div>
+
+    <div class="highlight">
+        📩 DM to book — first come, first served!
+    </div>
+
+</div>
+
+<footer>
+    LC Mobile Detail Co. © 2026
+</footer>
+
+</body>
+</html>
